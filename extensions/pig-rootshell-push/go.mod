@@ -1,4 +1,4 @@
-module github.com/tarasglek/pig-rootshell-push
+module github.com/tarasglek/pig-rootshell-push/extensions/pig-rootshell-push
 
 go 1.26
 

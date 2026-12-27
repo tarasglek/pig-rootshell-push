@@ -64,6 +64,7 @@ encrypts it for your device and sends it. See
 ## Test
 
 ```sh
+cd extensions/pig-rootshell-push
 go mod edit -replace github.com/Pi-in-Go/PiG/extensions/sdk="$(ls -td ~/.pig/state/pigsdk/sdk-[0-9a-f]*/ | head -1)"
 go test ./...
 go mod edit -dropreplace github.com/Pi-in-Go/PiG/extensions/sdk

@@ -1,0 +1,9 @@
+{
+  "name": "pig-rootshell-push",
+  "version": "0.1.1",
+  "description": "RootShell push notifications for PiG, without a Node process per chat",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/tarasglek/pig-rootshell-push.git"},
+  "keywords": ["pig-package"],
+  "pi": {"extensions": ["extensions/pig-rootshell-push"]}
+}
